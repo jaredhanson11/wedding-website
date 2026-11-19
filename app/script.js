@@ -70,6 +70,7 @@ const hiddenPages = [];
 
 // Unlisted pages: reachable by direct link only, never linked from the nav.
 // #/rehearsal — shared privately with rehearsal dinner guests.
+// #/crossword — Sip & Solve answer key, linked via QR code on the printed crossword.
 
 function handleRoute() {
   const hash = window.location.hash.slice(2); // Remove '#/' from hash

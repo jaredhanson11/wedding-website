@@ -39,6 +39,8 @@ Wedding website with a vanilla HTML/JS/CSS frontend (`app/`) and a Python FastAP
 
 **Rehearsal Dinner** (`#/rehearsal`, unlisted) — Not linked from any nav; the URL is shared privately (via the RSVP form) with rehearsal dinner guests only. Thursday, Dec 10: Ceremony Rehearsal 12:00–1:00 PM at Ethereal Gardens (rides coordinated for guests staying in Temecula), then Rehearsal Dinner 5:00 PM at Blackbird Tavern (same venue as the Welcome Party that follows at 6:30 PM).
 
+**Crossword Answer Key** (`#/crossword`, unlisted) — Not linked from any nav; reached via QR code on the printed "Sip & Solve" crossword. Shows `assets/crossword/answer-key.png` (cream/olive, 1056×1632). `answer-key-dark.svg` is an unused black-and-white alternative.
+
 **Registry** (`#/registry`) — Two cards linking out to the Amazon and Crate & Barrel registries. `hiddenPages` in `script.js` (currently empty) can hide a page again by redirecting its route to home.
 
 ## Development Commands
